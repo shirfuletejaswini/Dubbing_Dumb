@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+work/
+logs/
+*.pyc
+.DS_Store
+# Dubbed videos are too large for GitHub (they are on Google Drive); keep the English transcripts.
+output/*
+!output/*.srt

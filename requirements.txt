@@ -1,0 +1,13 @@
+# Python 3.12 (3.13+ is not yet supported by every ML dependency). System: ffmpeg.
+yt-dlp==2026.12.12
+mlx-whisper==0.4.3      # Apple Silicon only; see README for other machines
+demucs==4.1.0
+torch==2.16.0
+transformers==5.27.1
+sentencepiece==0.2.3
+sacremoses==0.2.0
+edge-tts==7.4.2
+librosa==1.0.1
+soundfile==0.14.0
+numpy==2.5.5
+rich==15.0.0
